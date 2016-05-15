@@ -9,7 +9,7 @@ To mark the event, the Sky at Night attempts to explain the many mysteries of Me
 维基页面连接：http://docuwiki.net/index.php?title=Mercury:_Problem_Child
 -----------------------------------------------
 
-网盘分流地址：http://pan.baidu.com/s/1eShTaTW 
+网盘分流地址：<a href="http://pan.baidu.com/s/1eShTaTW">http://pan.baidu.com/s/1eShTaTW</a> 
 
 中文字幕原稿：https://github.com/guestluo/Open_Srt/tree/master/Mercury.Problem.Child
 
